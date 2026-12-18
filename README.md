@@ -24,3 +24,10 @@ The beta guides will cover first-run setup, adding recipes, planning a week, cha
 ## Help and development
 
 Use [Issues](https://github.com/PrismoWerks/Kuche/issues) for bugs and questions. Source migration is in progress. No live pantry database, retailer account, credentials, purchase history, or backup belongs in Git. License and contribution terms are still being decided.
+
+
+## Demo screenshot
+
+This image shows the current Supperlist prototype with recipes entered in a separate demo database. Every meal and situation is fictional. The Kuche name and interface are still being prepared.
+
+<img width="1265" height="1120" alt="Fictional demo recipes in the local Supperlist prototype" src="https://github.com/user-attachments/assets/70f37fd2-4b7a-4a57-8fd1-79232a82642e" />
